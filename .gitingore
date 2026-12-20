@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# C++ and CUDA
+build/
+*.o
+*.out
+*.so
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI models and datasets
+*.pt
+*.pth
+*.gguf
+*.safetensors
+datasets/
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
